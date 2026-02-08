@@ -1,0 +1,59 @@
+"ui.background" = {bg = "back"}
+"ui.text" = {fg = "for"}
+"ui.window" = {fg = "for"}
+"ui.linenr" = {bg = "back", fg = "for"}
+"ui.linenr.selected" = {fg = "back", bg = "for"}
+"ui.menu" = {bg = "for", fg = "for"}
+"ui.menu.selected" = {bg = "back", fg = "for"}
+"ui.cursor" = {fg = "back", bg = "literal"}
+"ui.cursor.primary" = {fg = "back", bg = "for"}
+"ui.cursor.match" = {fg = "for", underline = {color = "literal", style = "line"}}
+"ui.bufferline" = {fg = "for", bg = "back"}
+"ui.bufferline.active" = {modifiers = ["reversed"]}
+"ui.selection" = {fg = "back", bg = "for"}
+"ui.selection.primary" = {fg = "back", bg = "literal"}
+"ui.statusline" = {fg = "back", bg = "for"}
+"ui.statusline.normal" = {fg = "for", bg = "back"}
+"ui.statusline.insert" = {bg = "literal"}
+"ui.statusline.select" = {bg = "semmantic"}
+"ui.help" = {fg = "for", bg = "back"}
+"ui.highlight" = {bg = "back", modifiers = ["reversed"]}
+"ui.popup" = {fg = "for", bg = "back"}
+"special" = {fg = "for"}
+"attribute" = {fg = "for"}
+"type" = {fg = "for"}
+"constructor" = {fg = "semmantic"}
+"constant" = {fg = "literal", modifiers = ["bold"]}
+"constant.character" = {fg = "for", modifiers = ["italic", "bold"]}
+"string" = {fg = "literal"}
+"string.special.symbol" = {modifiers = ["italic", "bold"]}
+"comment" = {fg = "semmantic"}
+"variable" = {fg = "for"}
+"label" = {fg = "for"}
+"punctuation" = {fg = "interruption", modifiers = ["bold"]}
+"function" = {fg = "for", modifiers = ["bold"]}
+"keyword" = {fg = "semmantic", modifiers = ["bold"]}
+"operator" = {fg = "semmantic", modifiers = ["bold"]}
+"tag" = {fg = "for"}
+"namespace" = {fg = "for", modifiers = ["bold"]}
+"storage" = {fg = "semmantic", modifiers = ["bold"]}
+"markup.heading" = {fg = "semmantic", modifiers = ["bold"]}
+"markup.list" = "interruption"
+"markup.list.checked" = "literal"
+"markup.list.unchecked" = "semmantic"
+"markup.bold" = {fg = "for", modifiers = ["bold"]}
+"markup.italic" = {fg = "for", modifiers = ["italic"]}
+"markup.strikethrough" = {fg = "for", modifiers = ["crossed_out"]}
+"markup.link" = {fg = "for", underline.style = "line"}
+"markup.quote" = {fg = "for"}
+"markup.raw" = {fg = "literal"}
+"diff.plus" = {fg = "literal"}
+"diff.delta" = {fg = "for"}
+"diff.minus" = {fg = "semmantic"}
+
+[palette]
+back = "#ffffff"
+for = "#000000"
+literal = "#009900"
+semmantic = "#aa00aa"
+interruption = "#7f7f7f"

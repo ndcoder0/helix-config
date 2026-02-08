@@ -1,0 +1,66 @@
+theme = "simple"
+
+[editor]
+line-number = "relative"
+mouse = true
+bufferline = "multiple"
+color-modes = true
+true-color = true
+shell = ["sh", "-c"]
+path-completion = false
+scrolloff = 1
+
+[editor.file-picker]
+hidden = false
+git-ignore = false
+ignore = false
+parents = false
+git-exclude = false
+
+[editor.gutters.line-numbers]
+min-width = 0
+
+[keys.normal]
+esc = ["collapse_selection", "keep_primary_selection"]
+"'" = "switch_case"
+"," = "reverse_selection_contents"
+"-" = "remove_primary_selection"
+"S-tab" = "jump_backward"
+"C-d" = "decrement"
+
+[keys.select]
+"'" = "switch_case"
+"." = "repeat_last_motion"
+"," = "reverse_selection_contents"
+"C-d" = "decrement"
+"-" = "remove_primary_selection"
+
+[keys.normal.z]
+h = ["jump_view_left"]
+k = ["jump_view_up"]
+l = ["jump_view_right"]
+j = ["jump_view_down"]
+c = [":buffer-close"]
+C = [":bco"]
+z = [":hnew"]
+Z = [":vnew"]
+r = [":reload"]
+
+[keys.select.z]
+h = ["jump_view_left"]
+k = ["jump_view_up"]
+l = ["jump_view_right"]
+j = ["jump_view_down"]
+c = [":buffer-close"]
+C = [":bco"]
+z = [":hnew"]
+Z = [":vnew"]
+
+[editor.statusline]
+mode.normal = "NORMAL"
+mode.insert = "INSERT"
+mode.select = "SELECT"
+separator = "|"
+
+[editor.search]
+smart-case = true

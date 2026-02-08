@@ -1,0 +1,51 @@
+[[language]]
+name = "rust"
+scope = "source.rust"
+injection-regex = "rust"
+file-types = ["rs"]
+roots = []
+auto-format = true
+indent = {tab-width = 4, unit = "    "}
+
+[language.auto-pairs]
+'(' = ')'
+'{' = '}'
+'[' = ']'
+'"' = '"'
+'`' = '`'
+
+[[language]]
+name = "javascript"
+scope = "source.js"
+injection-regex = "(js|javascript)"
+file-types = ["js", "mjs", "cjs", "rules", "es6", "pac", { glob = ".node_repl_history" }, { glob = "jakefile" }]
+shebangs = []
+roots = []
+indent = {tab-width = 4, unit = "    "}
+
+[[language]]
+name = "typescript"
+scope = "source.ts"
+injection-regex = "(ts|typescript)"
+file-types = ["ts"]
+shebangs = []
+roots = []
+indent = {tab-width = 4, unit = "    "}
+
+[[language]]
+name = "c"
+scope = "source.c"
+injection-regex = "c"
+file-types = ["c"]
+roots = []
+indent = {tab-width = 4, unit = "    "}
+language-servers = []
+
+[[language]]
+name = "zig"
+scope = "scope.zig"
+auto-format = false
+file-types = ["zig"]
+indent = { tab-width = 4, unit = "    " }
+injection-regex = "zig"
+roots = ["schema.json"]
