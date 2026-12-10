@@ -9,6 +9,8 @@ true-color = true
 shell = ["sh", "-c"]
 path-completion = false
 scrolloff = 1
+auto-completion = false
+middle-click-paste = false
 
 [editor.file-picker]
 hidden = false
